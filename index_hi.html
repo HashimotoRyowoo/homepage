@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>はしもとりょうー Official Site</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* 背景スライド用のレイヤー */
+    .bg {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation: fade 12s infinite;
+    }
+
+    .bg1 { background-image: url("bg1.jpg"); animation-delay: 0s; }
+    .bg2 { background-image: url("bg2.jpg"); animation-delay: 4s; }
+    .bg3 { background-image: url("bg3.jpg"); animation-delay: 8s; }
+
+    @keyframes fade {
+      0%   { opacity: 0; }
+      15%  { opacity: 1; }
+      35%  { opacity: 1; }
+      50%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    header {
+      position: relative;
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      position: relative;
+      margin-top: 100px;
+      z-index: 10;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 10px;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      color: #ccc;
+      padding: 10px;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <!-- 背景レイヤー -->
+  <div class="bg bg1"></div>
+  <div class="bg bg2"></div>
+  <div class="bg bg3"></div>
+
+  <header>
+    <h1>はしもとりょうー Official Site</h1>
+    <nav>
+      <a href="index.html">トップ</a>
+      <a href="about.html">紹介</a>
+      <a href="videos.html">動画</a>
+      <a href="univ.html">大東文化大学</a>
+      <a href="hindi.html">हिंदी / インド文化</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>ようこそ！</h2>
+    <p>はしもとりょうーの公式サイトへ</p>
+  </main>
+
+  <footer>
+    © 2025 はしもとりょうー Official Site
+  </footer>
+</body>
+</html>
